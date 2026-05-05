@@ -329,7 +329,7 @@
 				CODE_SIGN_ENTITLEMENTS = "task-manager/task-manager.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = X2UYR66749;
+				DEVELOPMENT_TEAM = L57X67ZBP6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "\"App\" needs to read your sleep, heart rate, and active calories to calculate your daily cognitive energy score.";
@@ -363,7 +363,7 @@
 				CODE_SIGN_ENTITLEMENTS = "task-manager/task-manager.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = X2UYR66749;
+				DEVELOPMENT_TEAM = L57X67ZBP6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "\"App\" needs to read your sleep, heart rate, and active calories to calculate your daily cognitive energy score.";
