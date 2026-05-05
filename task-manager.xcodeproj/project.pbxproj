@@ -6,8 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		373AC1552FA88702000405F4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 372A05FA2FA1F0AC00196D14 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 372A06012FA1F0AC00196D14;
+			remoteInfo = "task-manager";
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		372A06022FA1F0AC00196D14 /* task-manager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "task-manager.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		373AC1512FA88702000405F4 /* task_managerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = task_managerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -16,10 +27,22 @@
 			path = "task-manager";
 			sourceTree = "<group>";
 		};
+		373AC1522FA88702000405F4 /* task_managerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = task_managerTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		372A05FF2FA1F0AC00196D14 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		373AC14E2FA88702000405F4 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +56,7 @@
 			isa = PBXGroup;
 			children = (
 				372A06042FA1F0AC00196D14 /* task-manager */,
+				373AC1522FA88702000405F4 /* task_managerTests */,
 				372A06032FA1F0AC00196D14 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +65,7 @@
 			isa = PBXGroup;
 			children = (
 				372A06022FA1F0AC00196D14 /* task-manager.app */,
+				373AC1512FA88702000405F4 /* task_managerTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -70,6 +95,29 @@
 			productReference = 372A06022FA1F0AC00196D14 /* task-manager.app */;
 			productType = "com.apple.product-type.application";
 		};
+		373AC1502FA88702000405F4 /* task_managerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 373AC1592FA88702000405F4 /* Build configuration list for PBXNativeTarget "task_managerTests" */;
+			buildPhases = (
+				373AC14D2FA88702000405F4 /* Sources */,
+				373AC14E2FA88702000405F4 /* Frameworks */,
+				373AC14F2FA88702000405F4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				373AC1562FA88702000405F4 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				373AC1522FA88702000405F4 /* task_managerTests */,
+			);
+			name = task_managerTests;
+			packageProductDependencies = (
+			);
+			productName = task_managerTests;
+			productReference = 373AC1512FA88702000405F4 /* task_managerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -82,6 +130,10 @@
 				TargetAttributes = {
 					372A06012FA1F0AC00196D14 = {
 						CreatedOnToolsVersion = 26.0;
+					};
+					373AC1502FA88702000405F4 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 372A06012FA1F0AC00196D14;
 					};
 				};
 			};
@@ -100,12 +152,20 @@
 			projectRoot = "";
 			targets = (
 				372A06012FA1F0AC00196D14 /* task-manager */,
+				373AC1502FA88702000405F4 /* task_managerTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		372A06002FA1F0AC00196D14 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		373AC14F2FA88702000405F4 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +182,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		373AC14D2FA88702000405F4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		373AC1562FA88702000405F4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 372A06012FA1F0AC00196D14 /* task-manager */;
+			targetProxy = 373AC1552FA88702000405F4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		372A060B2FA1F0AC00196D14 /* Debug */ = {
@@ -251,11 +326,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "task-manager/task-manager.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = X2UYR66749;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "\"App\" needs to read your sleep, heart rate, and active calories to calculate your daily cognitive energy score.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -283,11 +360,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "task-manager/task-manager.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = X2UYR66749;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "\"App\" needs to read your sleep, heart rate, and active calories to calculate your daily cognitive energy score.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -310,6 +389,48 @@
 			};
 			name = Release;
 		};
+		373AC1572FA88702000405F4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = X2UYR66749;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Dana.task-managerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/task-manager.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/task-manager";
+			};
+			name = Debug;
+		};
+		373AC1582FA88702000405F4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = X2UYR66749;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Dana.task-managerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/task-manager.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/task-manager";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -327,6 +448,15 @@
 			buildConfigurations = (
 				372A060E2FA1F0AC00196D14 /* Debug */,
 				372A060F2FA1F0AC00196D14 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		373AC1592FA88702000405F4 /* Build configuration list for PBXNativeTarget "task_managerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				373AC1572FA88702000405F4 /* Debug */,
+				373AC1582FA88702000405F4 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
